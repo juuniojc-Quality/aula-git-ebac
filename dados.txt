@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome:Dário
+-Profissão:QA
+-Cidade:São Gonçalo
+-O que faz nas horas vaga:Estudo
+-Feedback sobre o curso Qualidade de Software: Melhr decisão da minha carreira.
+-Feedback sobre a plataforma de estudo da EBAC: Já sou aluno e gosto muito da escola.
 
 Obrigado!!!
 
